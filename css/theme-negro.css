@@ -1,0 +1,102 @@
+/* =========================================================
+   Variante de fondo negro (negro.html)
+   Fondos negros en toda la página; fotos e ilustración a color.
+   Los acentos de interfaz (botones, líneas, franja) pasan a blanco.
+   Se carga después del resto: solo pisa colores.
+   ========================================================= */
+:root.theme-negro {
+  --plano: #000000;
+  --plano-2: #141414;
+  --plano-3: #222222;
+  --linea: #FFFFFF;
+  --linea-soft: rgba(255, 255, 255, .14);
+  --hormigon: #0C0C0C;        /* fondo general */
+  --hormigon-2: #262626;      /* bordes y bases */
+  --grafito: #F2F2EF;         /* texto principal */
+  --acero: #A3A3A0;           /* texto secundario */
+}
+.theme-negro ::selection { background: #fff; color: #000; }
+.theme-negro .skip { color: #000; }
+
+/* ---------- Botones: blanco sobre negro ---------- */
+.theme-negro .btn--bordo { --bg: #fff; --fg: #000; --bd: #fff; --fill: #C9C9C6; }
+.theme-negro .btn--line { --bd: rgba(255, 255, 255, .5); }
+.theme-negro .btn--light { --bg: #fff; --fg: #000; --bd: #fff; --fill: #C9C9C6; }
+.theme-negro .btn--light:hover { color: #000; border-color: #fff; }
+.theme-negro .works :focus-visible, .theme-negro .services :focus-visible,
+.theme-negro .about :focus-visible, .theme-negro .invest :focus-visible { outline-color: #fff; }
+
+/* ---------- Preloader y nav ---------- */
+.theme-negro .preloader__shutter { background: radial-gradient(120% 80% at 50% 40%, #1A1A1A 0%, #000 70%); }
+.theme-negro .level__tube { background: rgba(255, 255, 255, .08); }
+.theme-negro .nav.is-solid { background: rgba(0, 0, 0, .88); }
+.theme-negro .nav__tape { background: repeating-linear-gradient(90deg, rgba(255, 255, 255, .22) 0 1px, transparent 1px 12px); }
+
+/* ---------- Hero: noche cerrada, la obra a color ---------- */
+.theme-negro .hero { background: #000; }
+.theme-negro .hero__sky { background: linear-gradient(180deg, #000 0%, #07090B 45%, #15191D 72%, #1E2226 82%, #1E2226 100%); }
+.theme-negro .hero__dusk { background: linear-gradient(180deg, #000 0%, #050505 55%, #1C1714 76%, #2E2219 83%, #2E2219 100%); }
+.theme-negro .hero__clouds { opacity: .08; }
+.theme-negro .hero::before { background: linear-gradient(90deg, rgba(0, 0, 0, .8) 0%, rgba(0, 0, 0, .45) 30%, rgba(0, 0, 0, 0) 50%); }
+.theme-negro .building #far { fill: #1B1F23; }
+.theme-negro .hero__title .line:last-child { color: #fff; }
+.theme-negro .stages::before { background: #fff; }
+.theme-negro .stages__n { color: #fff; }
+@media (max-width: 960px) {
+  .theme-negro .hero::before { background: linear-gradient(180deg, rgba(0, 0, 0, .7) 0%, rgba(0, 0, 0, .3) 45%, rgba(0, 0, 0, 0) 60%); }
+}
+
+/* ---------- Nosotros ---------- */
+.theme-negro .about { background: #0C0C0C; --bordo: #fff; } /* líneas de cota en blanco */
+
+/* ---------- Franja: cinta blanca sobre negro ---------- */
+.theme-negro .tape { background: #fff; color: #000; box-shadow: 0 0 0 1px #fff; }
+.theme-negro .tape__track svg path { stroke: #000; }
+
+/* ---------- Obras ---------- */
+.theme-negro .works { background: #000; }
+.theme-negro .chip { border-color: rgba(255, 255, 255, .55); color: #F2F2EF; }
+.theme-negro .chip:hover { background: rgba(255, 255, 255, .08); }
+.theme-negro .chip.is-active { background: #fff; border-color: #fff; color: #000; }
+.theme-negro .card__media::after { background: linear-gradient(180deg, transparent 45%, rgba(0, 0, 0, .85) 100%); }
+.theme-negro .card__grid { background-image: linear-gradient(rgba(255, 255, 255, .35) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .35) 1px, transparent 1px); }
+.theme-negro .card__badge--construccion { color: #000; }
+.theme-negro .card__btn:hover .card__more { background: #fff; border-color: #fff; color: #000; }
+
+/* ---------- Proceso ---------- */
+.theme-negro .process { background: #0C0C0C; }
+.theme-negro .step__art { background: #161616; }
+.theme-negro .art-gantt .bar--b { fill: #8C8C8A; }
+.theme-negro .process__ruler {
+  background: repeating-linear-gradient(90deg, rgba(255, 255, 255, .35) 0 1px, transparent 1px 10px) bottom / 100% 6px no-repeat,
+              repeating-linear-gradient(90deg, rgba(255, 255, 255, .65) 0 1.5px, transparent 1.5px 100px) bottom / 100% 14px no-repeat;
+}
+
+/* ---------- Servicios ---------- */
+.theme-negro .services { background: #000; }
+.theme-negro .svc:hover h3 { color: #fff; }
+
+/* ---------- MATTFRA I ---------- */
+.theme-negro .invest { background: #141414; border-block: 1px solid rgba(255, 255, 255, .1); }
+.theme-negro .invest__img { background: #222; }
+.theme-negro .floors__fl em { color: #000; }
+
+/* ---------- Contacto ---------- */
+.theme-negro .contact { background: radial-gradient(90% 70% at 85% 10%, #191919 0%, #000 65%); }
+.theme-negro .map iframe { filter: grayscale(1) invert(.92) contrast(1.05); }
+.theme-negro .form { background: #121212; }
+.theme-negro .field input, .theme-negro .field select, .theme-negro .field textarea { background: #000; border-color: rgba(255, 255, 255, .28); }
+.theme-negro .field input:focus, .theme-negro .field select:focus, .theme-negro .field textarea:focus { border-color: #fff; box-shadow: 0 0 0 3px rgba(255, 255, 255, .18); }
+
+/* ---------- Footer ---------- */
+.theme-negro .footer { background: #000; }
+.theme-negro .footer__word { color: #000; -webkit-text-stroke: 1px rgba(255, 255, 255, .4); }
+
+/* ---------- Ficha de obra ---------- */
+.theme-negro .modal { background: #121212; color: #F2F2EF; outline: 1px solid rgba(255, 255, 255, .1); }
+.theme-negro .modal::backdrop { background: rgba(0, 0, 0, .82); }
+.theme-negro .modal__cat { color: #A3A3A0; }
+.theme-negro .modal__progress .bar span { background: #fff; }
+.theme-negro .modal__close { background: #262626; }
+.theme-negro .modal__close span { background: #fff; }
+.theme-negro .modal__close:hover { background: #3A3A3A; }

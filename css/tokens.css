@@ -1,0 +1,52 @@
+:root {
+  /* Marca */
+  --plano: #12263A;
+  --plano-2: #1B3550;
+  --plano-3: #24476A;
+  --linea: #7DB9E3;
+  --linea-soft: rgba(125, 185, 227, .22);
+  --bordo: #6B1233;
+  --bordo-2: #861A43;
+  --hormigon: #E4E3DF;
+  --hormigon-2: #D3D1CB;
+  --hormigon-3: #B9B6AE;
+  --grafito: #24272B;
+  --acero: #5D656D;
+  --papel: #F4F4F1;
+  --luz: #FFD98A;
+
+  /* Tipografía */
+  --f-display: "Big Shoulders Display", "Arial Narrow", Impact, sans-serif;
+  --f-text: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --fs-sm: .875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: 1.375rem;
+  --fs-xl: 2rem;
+  --fs-2xl: clamp(2.75rem, 6vw, 5.5rem);
+  --fs-hero: clamp(4rem, 8.4vw, 9rem);
+
+  /* Espacio */
+  --s-1: .5rem;
+  --s-2: 1rem;
+  --s-3: 1.5rem;
+  --s-4: 2rem;
+  --s-5: 3rem;
+  --s-6: 4.5rem;
+  --s-7: 7rem;
+  --s-8: 10rem;
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --maxw: 1360px;
+
+  /* Movimiento */
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
+  --ease-in-out: cubic-bezier(.65, 0, .35, 1);
+  --t-fast: 180ms;
+  --t-med: 320ms;
+
+  /* Radios: casi rectos, como el hormigón; el redondeo solo en chips */
+  --r-sm: 2px;
+  --r-pill: 999px;
+
+  --nav-h: 72px;
+}
